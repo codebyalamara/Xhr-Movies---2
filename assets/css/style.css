@@ -1,5 +1,5 @@
 body{
-    background-color: #fffaf7;
+    background-color: #f4f1ea;
 }
 
 .spinner{
@@ -13,33 +13,34 @@ body{
 }
 
 .movie-card{
-    border: 1px solid #ffd6a5;
+    border: 2px solid #b45309;
     border-radius: 16px;
     overflow: hidden;
     background-color: #ffffff;
-    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    box-shadow: 0 5px 15px rgba(0,0,0,.12);
 }
 
 .movie-card .card-header{
-    background-color: #ffb4a2;
+    background-color: #92400e;
     color: #ffffff;
 }
 
 .movie-card .card-body{
     background-color: #ffffff;
+    color: #374151;
 }
 
 .movie-card .card-footer{
-    background-color: #ffe8d6;
+    background-color: #fde68a;
 }
 
 .movie-director{
-    color: #e76f51;
+    color: #b45309;
     font-weight: bold;
 }
 
 .movie-genre{
-    color: #6d6875;
+    color: #1f2937;
     font-weight: 600;
 }
 
